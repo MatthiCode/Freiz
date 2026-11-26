@@ -3,115 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Freiz – Compotes énergie naturelles</title>
-<meta name="description" content="Freiz : des compotes naturellement délicieuses, sans sucres ajoutés, qui te donnent de l'énergie longue durée. Deviens plus fort !">
+<title>Freiz – Compotes énergisantes sans sucres ajoutés</title>
+<meta name="description" content="Freiz : des compotes énergisantes en poche, sans sucres ajoutés. Fraise, Spéculos, Pomme, Caramel au beurre salé, Miel. Deviens plus fort !">
+<meta property="og:title" content="Freiz – Compotes énergisantes sans sucres ajoutés">
+<meta property="og:description" content="Freiz : des compotes énergisantes en poche, sans sucres ajoutés. Fraise, Spéculos, Pomme, Caramel au beurre salé, Miel. Deviens plus fort !">
+<meta property="og:image" content="assets/fraise.png">
+<meta name="theme-color" content="#e3262f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lilita+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-
-<div class="loader" id="loader"><span class="logo-word">FREIZ</span><div class="loader-bar"><i></i></div></div>
-
+<body class="home" style="--c:#e3262f;--d:#5a1d14">
+<a class="skip" href="#main">Aller au contenu</a>
 <header class="nav" id="nav">
-  <a href="#hero" class="logo-word">FREIZ</a>
-  <nav>
-    <a href="#gamme">La gamme</a>
-    <a href="#energie">Énergie</a>
-    <a href="#ingredients">Ingrédients</a>
-    <a href="#acheter">Où trouver</a>
-  </nav>
-  <a href="#gamme" class="pill small">Découvrir</a>
+  <a href="index.html" class="logo" aria-label="Freiz, accueil">FR<span>=</span>IZ</a>
+  <nav id="menu" aria-label="Navigation principale"><a href="index.html" class=on>Accueil</a><a href="gamme.html">La gamme</a><a href="energie.html">L'énergie</a><a href="histoire.html">Notre histoire</a><a href="ou-trouver.html">Où trouver</a></nav>
+  <a href="ou-trouver.html" class="btn btn-sm nav-cta">Commander</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
 </header>
+<main id="main">
 
-<main>
-<!-- HERO -->
 <section class="hero" id="hero">
-  <div class="hero-text">
-    <h1 class="split">Devient plus fort !</h1>
-    <p class="lead">Des compotes naturellement<br>délicieuses et qui te <em>boost</em>.</p>
-    <ul class="badges">
-      <li><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Énergie<br>longue durée</span></li>
-      <li><svg viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 10-5 15-15 15zM5 19 13 11"/></svg><span>100%<br>naturel</span></li>
-      <li><svg viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg><span>Parfait pour<br>le sport</span></li>
-    </ul>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> Compotes énergisantes</p>
+      <h1>Deviens<br>plus fort</h1>
+      <p class="lead" id="hero-desc">Le goût franc de la fraise bien mûre, onctueux et frais. La saveur préférée pour attaquer l'entraînement avec le sourire.</p>
+      <div class="hero-cta"><a id="hero-link" href="produit-fraise.html" class="btn btn-dark">Découvrir <span id="hero-name">Fraise Énergies</span></a>
+      <a href="gamme.html" class="btn btn-ghost">Toute la gamme</a></div>
+      <ul class="badges"><li><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Énergie<br>longue durée</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 10-5 15-15 15zM5 19 13 11"/></svg><span>Sans sucres<br>ajoutés</span></li>
+        <li><svg class="ic" viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg><span>Parfait pour<br>le sport</span></li></ul>
+    </div>
+    <div class="hero-stage" id="stage">
+      <div class="blob"></div>
+      <div class="slide on" data-c="#e3262f" data-d="#5a1d14" data-name="Fraise Énergies" data-href="produit-fraise.html" data-desc="Le goût franc de la fraise bien mûre, onctueux et frais. La saveur préférée pour attaquer l&#x27;entraînement avec le sourire.">
+  <img src="assets/fraise.png" alt="Poche Freiz Fraise Énergies"></div><div class="slide" data-c="#f8c01c" data-d="#6e3516" data-name="Spéculos Énergies" data-href="produit-speculos.html" data-desc="L&#x27;esprit du biscuit croustillant et caramélisé, en version compote. Le plaisir régressif qui donne des ailes.">
+  <img src="assets/speculos.png" alt="Poche Freiz Spéculos Énergies"></div><div class="slide" data-c="#79c142" data-d="#1d4a22" data-name="Pomme Énergies" data-href="produit-pomme.html" data-desc="La pomme croquante et acidulée, le grand classique de la compote, version boostée. Simple, fraîche, efficace.">
+  <img src="assets/pomme.png" alt="Poche Freiz Pomme Énergies"></div><div class="slide" data-c="#ee961c" data-d="#582c14" data-name="Caramel au beurre salé Énergies" data-href="produit-caramel.html" data-desc="Le caramel au beurre salé fondant, avec sa petite pointe de sel. Une douceur addictive qui n&#x27;oublie pas l&#x27;énergie.">
+  <img src="assets/caramel.png" alt="Poche Freiz Caramel au beurre salé Énergies"></div><div class="slide" data-c="#f2a91d" data-d="#69380f" data-name="Miel Énergies" data-href="produit-miel.html" data-desc="La douceur dorée du miel dans une compote lisse et réconfortante. Une énergie naturelle qui se savoure.">
+  <img src="assets/miel.png" alt="Poche Freiz Miel Énergies"></div>
+      <button class="arrow prev" id="prev" aria-label="Saveur précédente">←</button>
+      <button class="arrow next" id="next" aria-label="Saveur suivante">→</button>
+    </div>
   </div>
-  <div class="stage" id="stage"></div>
-  <button class="arrow" id="next" aria-label="Saveur suivante"><svg viewBox="0 0 56 16"><path d="M0 8h54M47 1l7 7-7 7"/></svg></button>
-  <a href="#gamme" class="pill cta">Découvrir la gamme</a>
-  <div class="scroll-hint">scroll</div>
+  <div class="dots" role="tablist" aria-label="Choisis ta saveur"><button class="dot on" data-i="0" aria-label="Fraise" style="--c:#e3262f"></button><button class="dot" data-i="1" aria-label="Spéculos" style="--c:#f8c01c"></button><button class="dot" data-i="2" aria-label="Pomme" style="--c:#79c142"></button><button class="dot" data-i="3" aria-label="Caramel au beurre salé" style="--c:#ee961c"></button><button class="dot" data-i="4" aria-label="Miel" style="--c:#f2a91d"></button></div>
 </section>
 
-<!-- MARQUEE -->
-<div class="marquee"><div class="track">
-  <span>Sans sucres ajoutés</span><b>⚡</b><span>100% naturel</span><b>⚡</b><span>Énergie longue durée</span><b>⚡</b><span>Parfait pour le sport</span><b>⚡</b>
-  <span>Sans sucres ajoutés</span><b>⚡</b><span>100% naturel</span><b>⚡</b><span>Énergie longue durée</span><b>⚡</b><span>Parfait pour le sport</span><b>⚡</b>
-</div></div>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i><span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i><span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i><span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i></div></div>
 
-<!-- MANIFESTE -->
-<section class="manifesto" id="energie">
-  <p class="reveal-words">Fini les boissons qui te boostent dix minutes avant de te laisser tomber. Freiz, c'est de la vraie compote de fruits, pensée pour t'accompagner de l'échauffement jusqu'à la ligne d'arrivée.</p>
-</section>
+<section class="section manifesto"><div class="wrap narrow">
+  <p class="reveal big-text">Fini les boissons qui te boostent dix minutes avant de te laisser tomber. Freiz, c'est de <em>la vraie compote</em>, pensée pour t'accompagner de l'échauffement jusqu'à la ligne d'arrivée.</p>
+</div></section>
 
-<!-- RUNNER -->
-<section class="runner" id="runner">
-  <div class="runner-bg" style="background-image:url(assets/runner.webp)"></div>
-  <div class="runner-fade"></div>
-  <div class="runner-copy">
-    <h2>Pousse<br>tes limites.</h2>
-    <p>Trail, running, vélo, salle : une poche dans la poche, et l'énergie arrive sans effort.</p>
-  </div>
-</section>
+<section class="section range"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow dark"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> La gamme</p><h2>5 saveurs, 0 excuse</h2>
+  <p>Choisis ta compote selon ton humeur et ton effort. Toutes sont sans sucres ajoutés.</p></div>
+  <div class="cards"><a class="card reveal" href="produit-fraise.html" style="--c:#e3262f;--d:#5a1d14">
+  <span class="card-tag">La gourmande</span>
+  <img src="assets/fraise.png" alt="Poche Freiz Fraise Énergies" loading="lazy">
+  <h3>Fraise</h3><span class="card-go">Découvrir <b>→</b></span></a><a class="card reveal" href="produit-speculos.html" style="--c:#f8c01c;--d:#6e3516">
+  <span class="card-tag">La biscuitée</span>
+  <img src="assets/speculos.png" alt="Poche Freiz Spéculos Énergies" loading="lazy">
+  <h3>Spéculos</h3><span class="card-go">Découvrir <b>→</b></span></a><a class="card reveal" href="produit-pomme.html" style="--c:#79c142;--d:#1d4a22">
+  <span class="card-tag">La classique</span>
+  <img src="assets/pomme.png" alt="Poche Freiz Pomme Énergies" loading="lazy">
+  <h3>Pomme</h3><span class="card-go">Découvrir <b>→</b></span></a><a class="card reveal" href="produit-caramel.html" style="--c:#ee961c;--d:#582c14">
+  <span class="card-tag">La régressive</span>
+  <img src="assets/caramel.png" alt="Poche Freiz Caramel au beurre salé Énergies" loading="lazy">
+  <h3>Caramel au beurre salé</h3><span class="card-go">Découvrir <b>→</b></span></a><a class="card reveal" href="produit-miel.html" style="--c:#f2a91d;--d:#69380f">
+  <span class="card-tag">La solaire</span>
+  <img src="assets/miel.png" alt="Poche Freiz Miel Énergies" loading="lazy">
+  <h3>Miel</h3><span class="card-go">Découvrir <b>→</b></span></a></div>
+</div></section>
 
-<!-- GAMME (scroll horizontal) -->
-<section class="range" id="gamme">
-  <div class="range-pin">
-    <h2 class="range-title">La gamme</h2>
-    <div class="range-track" id="rangeTrack"></div>
-  </div>
-</section>
+<section class="section perks"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow dark"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> Pourquoi Freiz</p><h2>L'énergie, version gourmande</h2></div>
+  <div class="perk-grid">
+    <article class="perk reveal"><div class="perk-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Une énergie qui dure</h3><p>Du carburant à base de fruits pour tenir la distance, sans le coup de barre qui suit.</p></article>
+    <article class="perk reveal"><div class="perk-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 10-5 15-15 15zM5 19 13 11"/></svg></div><h3>Sans sucres ajoutés</h3><p>Le goût vient des fruits et des ingrédients, pas d'un sucrage en plus. Une recette simple.</p></article>
+    <article class="perk reveal"><div class="perk-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M7 3h10l-1 4H8zM8 7v14h8V7"/></svg></div><h3>Pratique en poche</h3><p>Une poche souple avec bouchon : dans le sac, dans la poche de maillot, ou sur le vélo.</p></article>
+    <article class="perk reveal"><div class="perk-ic"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9.5h.01M15 9.5h.01"/></svg></div><h3>Vraiment bon</h3><p>Cinq saveurs gourmandes qu'on a envie de retrouver, pas une corvée de nutrition sportive.</p></article>
+  </div></div></section>
 
-<!-- BENEFICES -->
-<section class="benefits">
-  <h2 class="section-title">Pourquoi Freiz ?</h2>
-  <div class="cards">
-    <article class="card"><span class="num">01</span><h3>Énergie longue durée</h3><p>Des sucres naturels des fruits pour une énergie qui dure, sans coup de barre.</p></article>
-    <article class="card"><span class="num">02</span><h3>100% naturel</h3><p>Des fruits, point. Une recette courte, lisible et sans artifices.</p></article>
-    <article class="card"><span class="num">03</span><h3>Sans sucres ajoutés</h3><p>Le goût vient des fruits, pas du sucre en plus.</p></article>
-    <article class="card"><span class="num">04</span><h3>Pratique à emporter</h3><p>Une gourde souple avec bouchon : se boit d'une main, même en mouvement.</p></article>
-  </div>
-</section>
+<section class="section moments"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> Quand ?</p><h2>À chaque moment sa Freiz</h2></div>
+  <div class="steps">
+    <div class="step reveal"><b>01</b><h3>Avant</h3><p>Une poche 30 minutes avant de t'élancer pour partir du bon pied.</p></div>
+    <div class="step reveal"><b>02</b><h3>Pendant</h3><p>Une gorgée facile à avaler, sans eau ni couverts, même en pleine action.</p></div>
+    <div class="step reveal"><b>03</b><h3>Après</h3><p>Un petit plaisir gourmand pour clôturer ta séance en beauté.</p></div>
+  </div></div></section>
 
-<!-- INGREDIENTS -->
-<section class="ingredients" id="ingredients">
-  <div class="ing-text">
-    <h2 class="section-title left">Des fruits.<br>Rien d'autre.</h2>
-    <p>Pomme croquante, fraise, miel doré, spéculos, caramel au beurre salé : on part de recettes simples et on garde l'essentiel. Chaque saveur affiche clairement sa composition au dos de la poche.</p>
-  </div>
-  <div class="ing-orbit" id="orbit"></div>
-</section>
+<section class="runner"><div class="runner-bg" style="background-image:url(assets/runner.webp)"></div><div class="runner-fade"></div>
+  <div class="wrap runner-in reveal"><h2>Fais-toi plaisir,<br>va plus loin.</h2><a class="btn" href="gamme.html">Découvrir la gamme</a></div></section>
 
-<!-- OU TROUVER -->
-<section class="buy" id="acheter">
-  <h2 class="section-title">Où trouver Freiz ?</h2>
-  <p class="buy-sub">Laisse ton e‑mail pour être prévenu dès l'ouverture des ventes et des points de vente.</p>
-  <form class="signup" id="signup">
-    <input type="email" placeholder="ton@email.fr" required aria-label="Adresse e-mail">
-    <button class="pill" type="submit">Je veux être prévenu</button>
-  </form>
-  <p class="thanks" id="thanks" hidden>Merci ! Tu seras le premier au courant ⚡</p>
-</section>
-</main>
-
+<section class="section quotes"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow dark"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> Ils en parlent</p><h2>La team Freiz</h2></div>
+  <div class="quote-grid">
+    <blockquote class="reveal">« Je n'aurais jamais cru manger une compote en plein footing. Et pourtant ça passe tout seul. »<cite>— Julie, coureuse du dimanche</cite></blockquote>
+    <blockquote class="reveal">« Le caramel au beurre salé, c'est dangereux. Dans la poche du maillot à chaque sortie. »<cite>— Thomas, cycliste</cite></blockquote>
+    <blockquote class="reveal">« Mes enfants adorent la pomme et moi la fraise. Tout le monde est content. »<cite>— Sarah, maman sportive</cite></blockquote>
+  </div></div></section>
+<section class="band news-band"><div class="wrap news-in reveal">
+  <h2>Rejoins la team Freiz</h2><p>Reçois en avant-première nos nouvelles saveurs, nos défis sportifs et des surprises.</p>
+  <form class="news big" data-newsletter><label class="sr" for="nl2">Ton e-mail</label>
+  <input id="nl2" type="email" required placeholder="ton@email.fr"><button class="btn">Je m'inscris</button><p class="form-msg" role="status"></p></form></div></section></main>
 <footer class="footer">
-  <span class="logo-word">FREIZ</span>
-  <p>© <span id="y"></span> Freiz. Les compotes qui te boostent.</p>
-  <nav><a href="#">Mentions légales</a><a href="#">Contact</a><a href="#">Instagram</a></nav>
+  <div class="wrap foot-grid">
+    <div>
+      <a href="index.html" class="logo big">FR<span>=</span>IZ</a>
+      <p class="foot-claim">Deviens plus fort.<br>Des compotes énergisantes, sans sucres ajoutés.</p>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2 4.2 5 4.5"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z"/></svg></a>
+      </div>
+    </div>
+    <div><h4>La gamme</h4><ul><li><a href="produit-fraise.html">Fraise</a></li><li><a href="produit-speculos.html">Spéculos</a></li><li><a href="produit-pomme.html">Pomme</a></li><li><a href="produit-caramel.html">Caramel au beurre salé</a></li><li><a href="produit-miel.html">Miel</a></li></ul></div>
+    <div><h4>Freiz</h4><ul>
+      <li><a href="energie.html">L'énergie</a></li><li><a href="histoire.html">Notre histoire</a></li>
+      <li><a href="ou-trouver.html">Où trouver</a></li><li><a href="contact.html">Contact</a></li><li><a href="energie.html#faq">FAQ</a></li></ul></div>
+    <div><h4>Reste dans la course</h4>
+      <form class="news" data-newsletter><label class="sr" for="nl-mail">Ton e-mail</label>
+        <input id="nl-mail" type="email" required placeholder="ton@email.fr"><button class="btn btn-sm">OK</button>
+        <p class="form-msg" role="status"></p></form>
+      <p class="small">Nouveautés, bons plans et défis. Pas de spam, promis.</p></div>
+  </div>
+  <div class="wrap legal"><span>© 2026 Freiz. Tous droits réservés.</span><a href="mentions-legales.html">Mentions légales</a><span>À consommer dans le cadre d'une alimentation variée et équilibrée.</span></div>
 </footer>
-
-<script src="vendor/gsap.min.js"></script>
-<script src="vendor/ScrollTrigger.min.js"></script>
-<script src="main.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
