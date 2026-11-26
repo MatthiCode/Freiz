@@ -22,10 +22,16 @@
   if (slides.length) {
     const dots = $$('.dot'), meta = document.querySelector('meta[name=theme-color]');
     let i = 0, timer;
-    const go = n => {
-      i = (n + slides.length) % slides.length;
+    const go = target => {
+      i = (target + slides.length) % slides.length;
       const s = slides[i], st = document.body.style;
-      slides.forEach((x, k) => x.classList.toggle('on', k === i));
+      const n = slides.length;
+      slides.forEach((x, k) => {
+        const o = ((k - i + n + Math.floor(n / 2)) % n) - Math.floor(n / 2);
+        x.style.setProperty('--o', o); x.style.setProperty('--ao', Math.abs(o));
+        x.toggleAttribute('data-far', Math.abs(o) > 1);
+        x.classList.toggle('on', o === 0);
+      });
       dots.forEach((x, k) => x.classList.toggle('on', k === i));
       st.setProperty('--c', s.dataset.c); st.setProperty('--d', s.dataset.d);
       if (meta) meta.content = s.dataset.c;
@@ -34,6 +40,7 @@
       $('#hero-link').href = s.dataset.href;
     };
     const play = () => { clearInterval(timer); if (!matchMedia('(prefers-reduced-motion:reduce)').matches) timer = setInterval(() => go(i + 1), 5000); };
+    slides.forEach((s, k) => s.addEventListener('click', () => { if (k !== i) { go(k); play(); } }));
     $('#next').onclick = () => { go(i + 1); play(); };
     $('#prev').onclick = () => { go(i - 1); play(); };
     dots.forEach(d => d.onclick = () => { go(+d.dataset.i); play(); });
@@ -41,7 +48,7 @@
     const stage = $('#stage');
     stage.addEventListener('touchstart', e => x0 = e.touches[0].clientX, { passive: true });
     stage.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); play(); } x0 = null; });
-    play();
+    go(0); play();
   }
 
   // Newsletter (démo : à brancher sur votre outil d'emailing)

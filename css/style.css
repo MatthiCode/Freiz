@@ -39,21 +39,26 @@ h3{font-size:1.6rem}
 /* hero */
 .hero,.page-hero,.pdp{background:var(--c);transition:background .6s;position:relative;overflow:hidden}
 .hero{min-height:100vh;padding:7rem 0 6rem;display:flex;align-items:center}
-.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.hero-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:2rem;align-items:center}
 .hero h1 .dotmark{color:#fff}
-.hero-cta{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+.hero-text{position:relative;z-index:6}.hero-cta{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
 .badges{display:inline-flex;margin-top:2.5rem;background:#0000001f;border-radius:18px;padding:.9rem 0}
 .badges li{display:flex;flex-direction:column;align-items:center;gap:.3rem;padding:0 1.3rem;font-size:.78rem;font-weight:600;text-align:center;line-height:1.2}
 .badges li+li{border-left:1px solid #0004}.badges .ic{width:32px;height:32px}
 .hero-stage{position:relative;height:min(72vh,640px);display:grid;place-items:center}
 .blob{position:absolute;width:85%;aspect-ratio:1;border-radius:46% 54% 60% 40%/50% 42% 58% 50%;background:#ffffff38;animation:morph 9s ease-in-out infinite}
 @keyframes morph{50%{border-radius:58% 42% 40% 60%/42% 58% 42% 58%;transform:rotate(14deg) scale(1.04)}}
-.slide{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:translateX(60px) rotate(8deg) scale(.9);transition:opacity .6s,transform .7s cubic-bezier(.2,.9,.3,1);pointer-events:none}
-.slide.on{opacity:1;transform:none;pointer-events:auto}
-.slide img{height:88%;width:auto;filter:drop-shadow(0 30px 30px #0005);animation:float 4s ease-in-out infinite}
+.slide{--o:0;position:absolute;inset:0;display:grid;place-items:center;cursor:pointer;
+ transform:translateX(calc(var(--o)*36%)) scale(calc(1 - var(--ao)*.38)) rotate(calc(var(--o)*5deg));
+ opacity:calc(1 - var(--ao)*.25);z-index:calc(5 - var(--ao));filter:brightness(calc(1 - var(--ao)*.12));
+ transition:transform .7s cubic-bezier(.2,.9,.3,1),opacity .6s,filter .6s}
+.slide{pointer-events:none}.slide img{pointer-events:auto}.slide[data-far] img{pointer-events:none}.slide[data-far]{opacity:0}
+.slide.on{cursor:default}
+.slide img{height:88%;width:auto;filter:drop-shadow(0 30px 30px #0005)}
+.slide.on img{animation:float 4s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-14px) rotate(-2deg)}}
 .arrow{position:absolute;top:50%;width:56px;height:56px;border-radius:50%;border:3px solid var(--ink);background:#fff;font-size:1.4rem;cursor:pointer;transition:transform .2s;z-index:3}
-.arrow:hover{transform:scale(1.12)}.arrow.prev{left:0}.arrow.next{right:0}
+.arrow:hover{transform:scale(1.12)}.arrow{top:auto;bottom:-8px;width:48px;height:48px}.arrow.prev{left:calc(50% - 130px)}.arrow.next{right:calc(50% - 130px)}.arrow{z-index:10}
 .dots{position:absolute;bottom:2rem;left:50%;translate:-50% 0;display:flex;gap:.7rem}
 .dot{width:16px;height:16px;border-radius:50%;border:3px solid var(--ink);background:transparent;cursor:pointer;transition:.3s}
 .dot.on{background:var(--ink);width:40px;border-radius:10px}
@@ -133,3 +138,6 @@ blockquote:nth-child(2){background:#f8c01c}blockquote:nth-child(3){background:#7
 }
 @media(max-width:560px){.foot-grid{grid-template-columns:1fr}.arrow{display:none}.badges li{padding:0 .8rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.hero h1{font-size:clamp(2.8rem,5.6vw,5.2rem);white-space:nowrap}
+.hero-stage{height:min(66vh,600px)}
+@media(max-width:900px){.hero-stage{height:420px}}
