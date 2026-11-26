@@ -36,7 +36,7 @@ ul{list-style:none}
 .badges svg{width:34px;height:34px;fill:none;stroke:#fff;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
 .stage{position:relative;height:78vh;min-height:520px}
 .stage .pouch{position:absolute;left:0;bottom:0;width:var(--pw);transform-origin:50% 100%;will-change:transform}
-.stage .pouch svg{display:block;width:100%;height:auto;filter:drop-shadow(0 25px 30px #0006)}
+.stage .pouch img{display:block;width:100%;height:auto;filter:drop-shadow(0 25px 30px #0006)}
 .arrow{position:absolute;right:40px;top:50%;width:100px;height:100px;border-radius:50%;background:#fff;border:0;cursor:pointer;display:grid;place-content:center;z-index:5;transition:transform .2s,background .2s}
 .arrow:hover{background:var(--neon);transform:scale(1.08)}
 .arrow svg{width:56px;height:16px;fill:none;stroke:#000;stroke-width:1.6}
@@ -66,10 +66,10 @@ ul{list-style:none}
 .range-pin{height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
 .range-title{font-family:var(--display);font-size:clamp(3rem,7vw,6rem);text-transform:uppercase;padding:0 2.9rem;margin-bottom:1rem}
 .range-track{display:flex;gap:4vw;padding:0 8vw;width:max-content;align-items:flex-end}
-.flavor{width:min(32vw,340px);flex:none;text-align:center}
+.flavor{width:min(28vw,320px);flex:none;text-align:center}
 .flavor .ph{aspect-ratio:260/460;border-radius:32px;display:grid;place-items:center;padding:1rem;transition:transform .3s}
 .flavor:hover .ph{transform:translateY(-10px) rotate(-2deg)}
-.flavor svg{width:78%;height:auto;filter:drop-shadow(0 20px 20px #0005)}
+.flavor img{width:62%;height:auto;filter:drop-shadow(0 20px 20px #0005)}
 .flavor h3{font-family:var(--display);font-size:1.8rem;text-transform:uppercase;margin-top:1rem}
 .flavor p{opacity:.75;font-size:.95rem;margin-top:.3rem}
 
