@@ -24,31 +24,20 @@
 </header>
 <main id="main">
 
-<section class="hero" id="hero">
-  <div class="wrap hero-in">
-    <div class="hero-text">
-      <p class="eyebrow"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> Compotes énergisantes</p>
-      <h1>Deviens<br>plus fort</h1>
-      <p class="lead" id="hero-desc">Le goût franc de la fraise bien mûre, onctueux et frais. La saveur préférée pour attaquer l'entraînement avec le sourire.</p>
-      <div class="hero-cta"><a id="hero-link" href="produit-fraise.html" class="btn btn-dark">Découvrir <span id="hero-name">Fraise Énergies</span></a>
-      <a href="gamme.html" class="btn btn-ghost">Toute la gamme</a></div>
-      <ul class="badges"><li><svg class="ic" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>Énergie<br>longue durée</span></li>
-        <li><svg class="ic" viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 10-5 15-15 15zM5 19 13 11"/></svg><span>Sans sucres<br>ajoutés</span></li>
-        <li><svg class="ic" viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg><span>Parfait pour<br>le sport</span></li></ul>
-    </div>
-    <div class="hero-stage" id="stage">
-      <div class="blob"></div>
-      <div class="slide on" data-c="#e3262f" data-d="#5a1d14" data-name="Fraise Énergies" data-href="produit-fraise.html" data-desc="Le goût franc de la fraise bien mûre, onctueux et frais. La saveur préférée pour attaquer l&#x27;entraînement avec le sourire.">
-  <img src="assets/fraise.png" alt="Poche Freiz Fraise Énergies"></div><div class="slide" data-c="#f8c01c" data-d="#6e3516" data-name="Spéculos Énergies" data-href="produit-speculos.html" data-desc="L&#x27;esprit du biscuit croustillant et caramélisé, en version compote. Le plaisir régressif qui donne des ailes.">
-  <img src="assets/speculos.png" alt="Poche Freiz Spéculos Énergies"></div><div class="slide" data-c="#79c142" data-d="#1d4a22" data-name="Pomme Énergies" data-href="produit-pomme.html" data-desc="La pomme croquante et acidulée, le grand classique de la compote, version boostée. Simple, fraîche, efficace.">
-  <img src="assets/pomme.png" alt="Poche Freiz Pomme Énergies"></div><div class="slide" data-c="#ee961c" data-d="#582c14" data-name="Caramel au beurre salé Énergies" data-href="produit-caramel.html" data-desc="Le caramel au beurre salé fondant, avec sa petite pointe de sel. Une douceur addictive qui n&#x27;oublie pas l&#x27;énergie.">
-  <img src="assets/caramel.png" alt="Poche Freiz Caramel au beurre salé Énergies"></div><div class="slide" data-c="#f2a91d" data-d="#69380f" data-name="Miel Énergies" data-href="produit-miel.html" data-desc="La douceur dorée du miel dans une compote lisse et réconfortante. Une énergie naturelle qui se savoure.">
-  <img src="assets/miel.png" alt="Poche Freiz Miel Énergies"></div>
+<section class="hero" id="hero" aria-roledescription="carrousel" aria-label="Les saveurs Freiz">
+  <div class="glow" id="glow"></div>
+  <h1 class="hero-title">Deviens plus fort</h1>
+  <div class="ribbon" id="ribbon" data-flavors='[{&quot;id&quot;: &quot;fraise&quot;, &quot;name&quot;: &quot;Fraise Énergies&quot;, &quot;tag&quot;: &quot;La gourmande&quot;, &quot;c&quot;: &quot;#e3262f&quot;, &quot;d&quot;: &quot;#5a1d14&quot;, &quot;img&quot;: &quot;assets/fraise.png&quot;}, {&quot;id&quot;: &quot;speculos&quot;, &quot;name&quot;: &quot;Spéculos Énergies&quot;, &quot;tag&quot;: &quot;La biscuitée&quot;, &quot;c&quot;: &quot;#f8c01c&quot;, &quot;d&quot;: &quot;#6e3516&quot;, &quot;img&quot;: &quot;assets/speculos.png&quot;}, {&quot;id&quot;: &quot;pomme&quot;, &quot;name&quot;: &quot;Pomme Énergies&quot;, &quot;tag&quot;: &quot;La classique&quot;, &quot;c&quot;: &quot;#79c142&quot;, &quot;d&quot;: &quot;#1d4a22&quot;, &quot;img&quot;: &quot;assets/pomme.png&quot;}, {&quot;id&quot;: &quot;caramel&quot;, &quot;name&quot;: &quot;Caramel au beurre salé Énergies&quot;, &quot;tag&quot;: &quot;La régressive&quot;, &quot;c&quot;: &quot;#ee961c&quot;, &quot;d&quot;: &quot;#582c14&quot;, &quot;img&quot;: &quot;assets/caramel.png&quot;}, {&quot;id&quot;: &quot;miel&quot;, &quot;name&quot;: &quot;Miel Énergies&quot;, &quot;tag&quot;: &quot;La solaire&quot;, &quot;c&quot;: &quot;#f2a91d&quot;, &quot;d&quot;: &quot;#69380f&quot;, &quot;img&quot;: &quot;assets/miel.png&quot;}]' tabindex="0" aria-label="Fais défiler les saveurs avec les flèches du clavier"></div>
+  <div class="hero-bottom">
+    <p class="hero-tag" id="hero-tag">La gourmande</p>
+    <h2 class="hero-name" id="hero-name" aria-live="polite">Fraise Énergies</h2>
+    <div class="scrub" id="scrub">
       <button class="arrow prev" id="prev" aria-label="Saveur précédente">←</button>
+      <div class="track-bar" id="bar" style="background:linear-gradient(90deg,#e3262f,#f8c01c,#79c142,#ee961c,#f2a91d)"><i class="knob" id="knob"></i><b style="left:10.0%"></b><b style="left:30.0%"></b><b style="left:50.0%"></b><b style="left:70.0%"></b><b style="left:90.0%"></b></div>
       <button class="arrow next" id="next" aria-label="Saveur suivante">→</button>
     </div>
+    <a id="hero-link" href="produit-fraise.html" class="btn">Découvrir Fraise</a>
   </div>
-  <div class="dots" role="tablist" aria-label="Choisis ta saveur"><button class="dot on" data-i="0" aria-label="Fraise" style="--c:#e3262f"></button><button class="dot" data-i="1" aria-label="Spéculos" style="--c:#f8c01c"></button><button class="dot" data-i="2" aria-label="Pomme" style="--c:#79c142"></button><button class="dot" data-i="3" aria-label="Caramel au beurre salé" style="--c:#ee961c"></button><button class="dot" data-i="4" aria-label="Miel" style="--c:#f2a91d"></button></div>
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="track"><span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i><span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i><span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i><span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i></div></div>

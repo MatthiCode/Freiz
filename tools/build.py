@@ -105,28 +105,25 @@ slides = "".join(f'''<div class="slide{" on" if i==0 else ""}" data-c="{p["c"]}"
   <img src="assets/{p["img"]}" alt="Poche Freiz {p["full"]}"></div>''' for i,p in enumerate(PRODUCTS))
 dots = "".join(f'<button class="dot{" on" if i==0 else ""}" data-i="{i}" aria-label="{p["name"]}" style="--c:{p["c"]}"></button>' for i,p in enumerate(PRODUCTS))
 mq = "".join('<span>Sans sucres ajoutés</span><i>⚡</i><span>Énergie longue durée</span><i>⚡</i><span>Goût compote</span><i>⚡</i><span>Pratique en poche</span><i>⚡</i>' for _ in range(4))
+FLAV_JSON = html.escape(__import__("json").dumps([dict(id=q["id"], name=q["full"], tag=q["tag"], c=q["c"], d=q["d"], img="assets/" + q["img"]) for q in PRODUCTS], ensure_ascii=False), quote=True)
+GRAD_STR = ",".join(q["c"] for q in PRODUCTS)
+TICKS_STR = "".join(f'<b style="left:{(k + .5) / len(PRODUCTS) * 100:.1f}%"></b>' for k in range(len(PRODUCTS)))
 home = head("Freiz – Compotes énergisantes sans sucres ajoutés", "Freiz : des compotes énergisantes en poche, sans sucres ajoutés. Fraise, Spéculos, Pomme, Caramel au beurre salé, Miel. Deviens plus fort !", "index.html", p0["c"], p0["d"], "home")
 home += f'''
-<section class="hero" id="hero">
-  <div class="wrap hero-in">
-    <div class="hero-text">
-      <p class="eyebrow">{BOLT} Compotes énergisantes</p>
-      <h1>Deviens<br>plus fort</h1>
-      <p class="lead" id="hero-desc">{p0["desc"]}</p>
-      <div class="hero-cta"><a id="hero-link" href="produit-fraise.html" class="btn btn-dark">Découvrir <span id="hero-name">{p0["full"]}</span></a>
-      <a href="gamme.html" class="btn btn-ghost">Toute la gamme</a></div>
-      <ul class="badges"><li>{BOLT}<span>Énergie<br>longue durée</span></li>
-        <li><svg class="ic" viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 10-5 15-15 15zM5 19 13 11"/></svg><span>Sans sucres<br>ajoutés</span></li>
-        <li><svg class="ic" viewBox="0 0 24 24"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg><span>Parfait pour<br>le sport</span></li></ul>
-    </div>
-    <div class="hero-stage" id="stage">
-      <div class="blob"></div>
-      {slides}
+<section class="hero" id="hero" aria-roledescription="carrousel" aria-label="Les saveurs Freiz">
+  <div class="glow" id="glow"></div>
+  <h1 class="hero-title">Deviens plus fort</h1>
+  <div class="ribbon" id="ribbon" data-flavors='{FLAV_JSON}' tabindex="0" aria-label="Fais défiler les saveurs avec les flèches du clavier"></div>
+  <div class="hero-bottom">
+    <p class="hero-tag" id="hero-tag">{p0["tag"]}</p>
+    <h2 class="hero-name" id="hero-name" aria-live="polite">{p0["full"]}</h2>
+    <div class="scrub" id="scrub">
       <button class="arrow prev" id="prev" aria-label="Saveur précédente">←</button>
+      <div class="track-bar" id="bar" style="background:linear-gradient(90deg,{GRAD_STR})"><i class="knob" id="knob"></i>{TICKS_STR}</div>
       <button class="arrow next" id="next" aria-label="Saveur suivante">→</button>
     </div>
+    <a id="hero-link" href="produit-fraise.html" class="btn">Découvrir Fraise</a>
   </div>
-  <div class="dots" role="tablist" aria-label="Choisis ta saveur">{dots}</div>
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="track">{mq}</div></div>

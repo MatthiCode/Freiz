@@ -141,3 +141,35 @@ blockquote:nth-child(2){background:#f8c01c}blockquote:nth-child(3){background:#7
 .hero h1{font-size:clamp(2.8rem,5.6vw,5.2rem);white-space:nowrap}
 .hero-stage{height:min(66vh,600px)}
 @media(max-width:900px){.hero-stage{height:420px}}
+
+/* ===== Hero 3D (carrousel ruban) ===== */
+.hero{background:#080808;color:#fff;padding:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.hero .glow{position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 105%,var(--g,#e3262f) 0%,transparent 70%),radial-gradient(50% 40% at 50% 38%,#ffffff14,transparent);transition:background .8s;opacity:.9}
+.hero-title{position:relative;z-index:3;text-align:center;font-size:clamp(1rem,1.6vw,1.3rem);letter-spacing:.3em;margin-top:5.6rem;white-space:normal;opacity:.85}
+.ribbon{position:relative;flex:1;min-height:340px;perspective:1500px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:hidden;outline-offset:-4px}
+.ribbon:active{cursor:grabbing}
+.pouch{position:absolute;left:50%;top:50%;will-change:transform;transform-style:preserve-3d;cursor:pointer}
+.pouch img{height:clamp(230px,46vh,430px);width:auto;pointer-events:none;filter:drop-shadow(0 30px 28px #000a)}
+.hero-bottom{position:relative;z-index:3;display:grid;justify-items:center;gap:.9rem;padding:0 1rem 2.2rem}
+.hero-tag{text-transform:uppercase;letter-spacing:.25em;font-size:.8rem;font-weight:700;color:var(--c)}
+.hero-name{font-size:clamp(2rem,5.4vw,4.4rem);text-align:center;text-transform:uppercase;font-style:italic;max-width:14em}
+.pop{animation:pop .55s cubic-bezier(.2,.9,.3,1)}@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.96)}}
+.scrub{display:flex;align-items:center;gap:1rem;width:min(640px,100%)}
+.track-bar{position:relative;flex:1;height:5px;border-radius:5px;cursor:pointer;touch-action:none}
+.track-bar::before{content:"";position:absolute;inset:-16px 0}
+.track-bar b{position:absolute;top:50%;width:2px;height:12px;translate:-50% -50%;background:#fff6}
+.knob{position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--c);border:3px solid #fff;translate:-50% -50%;box-shadow:0 0 18px var(--c);pointer-events:none}
+.hero .arrow{position:static;width:40px;height:40px;font-size:1.1rem;background:transparent;color:#fff;border-color:#fff6;flex:none}
+.hero .arrow:hover{background:#fff;color:#000}
+.hero .btn{border-color:#fff;box-shadow:0 5px 0 var(--c)}
+.hero .btn:hover{box-shadow:0 8px 0 var(--c)}
+.home .nav:not(.solid) .logo,.home .nav:not(.solid) nav a{color:#fff}
+.home .nav.solid{background:#080808ee;backdrop-filter:blur(10px)}.home .nav.solid .logo,.home .nav.solid nav a{color:#fff}
+.home .nav .btn-sm{box-shadow:0 3px 0 var(--c)}
+.home .burger{background:#fff}.home .burger i{background:#000}
+@media(max-width:900px){.home .nav nav{background:#080808}.hero-title{margin-top:5rem}.ribbon{min-height:300px}}
+.hero{align-items:stretch}.ribbon{width:100%}
+.hero h1.hero-title{font-size:clamp(.95rem,1.5vw,1.2rem);white-space:normal;font-family:var(--body);font-weight:700}
+.hero .hero-name{font-size:clamp(2rem,5.4vw,4.4rem)}
+.pouch img{height:clamp(200px,36vh,360px)}
+@media(max-width:900px){.pouch img{height:clamp(200px,34vh,300px)}}
